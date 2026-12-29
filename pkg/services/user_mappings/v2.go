@@ -39,7 +39,7 @@ func New(repo services.Repository, legalValues services.SimpleQuery, host string
 func (svc *V2Service) Query(query *UserMappingsQuery) ([]UserMapping, error) {
 	resp, err := svc.Repository.Read(olhttp.OLHTTPRequest{
 		URL:        svc.Endpoint,
-		Headers:    map[string]string{"Content-Type": "userMappinglication/json"},
+		Headers:    map[string]string{"Content-Type": "application/json"},
 		AuthMethod: "bearer",
 		Payload:    query,
 	})

@@ -123,7 +123,7 @@ func TestQueryWithAssignments(t *testing.T) {
 				},
 			},
 		},
-		"it returns many privileges and assigned resources, where no assigned resources included if subsequent assigned resource call fails intermettently if no query given": {
+		"it returns many privileges and assigned resources, where no assigned resources included if subsequent assigned resource call fails intermittently if no query given": {
 			queryPayload: &PrivilegeQuery{},
 			expectedResponse: []Privilege{
 				Privilege{ID: oltypes.String("asdf"), Name: oltypes.String("privilege"), RoleIDs: []int{1, 2, 3}},

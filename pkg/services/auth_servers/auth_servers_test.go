@@ -163,7 +163,7 @@ func TestUpdate(t *testing.T) {
 		expectedError  error
 		repository     *test.MockRepository
 	}{
-		"it updates a auth server": {
+		"it updates an auth server": {
 			updatePayload: &AuthServer{
 				ID:   oltypes.Int32(1),
 				Name: oltypes.String("update"),
@@ -213,7 +213,7 @@ func TestCreate(t *testing.T) {
 		expectedError  error
 		repository     *test.MockRepository
 	}{
-		"it creates a auth server": {
+		"it creates an auth server": {
 			createPayload: &AuthServer{
 				Name: oltypes.String("name"),
 				Configuration: &AuthServerConfiguration{

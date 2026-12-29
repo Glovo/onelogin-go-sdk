@@ -16,7 +16,7 @@ func TestQuery(t *testing.T) {
 		expectedError    error
 		repository       *test.MockRepository
 	}{
-		"It queries all scopes assigend to an auth server": {
+		"It queries all scopes assigned to an auth server": {
 			queryPayload: &ScopesQuery{AuthServerID: "1"},
 			expectedResponse: []Scope{
 				Scope{

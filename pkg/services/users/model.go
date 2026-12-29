@@ -16,7 +16,7 @@ const (
 	StatusLocked
 	StatusPasswordExpired
 	StatusAwaitingPasswordReset     // The user is required to reset their password.
-	statusUnused6                   // There is not user status with a value of 6.
+	statusUnused6                   // There is no user status with a value of 6.
 	StatusPasswordPending           // The user has not yet set their password.
 	StatusSecurityQuestionsRequired // The user has not yet set their security questions.
 )

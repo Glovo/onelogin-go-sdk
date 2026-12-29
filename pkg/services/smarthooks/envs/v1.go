@@ -68,7 +68,7 @@ func (svc *V1Service) GetOne(id string) (*EnvVar, error) {
 	return &out, nil
 }
 
-// Create takes a envVar without an id and attempts to use the parameters to create it
+// Create takes an envVar without an id and attempts to use the parameters to create it
 // in the API. Modifies the envVar in place, or returns an error if one occurs
 func (svc *V1Service) Create(envVar *EnvVar) (*EnvVar, error) {
 	out := EnvVar{}
@@ -90,7 +90,7 @@ func (svc *V1Service) Create(envVar *EnvVar) (*EnvVar, error) {
 	return &out, nil
 }
 
-// Update takes a envVar and an id and attempts to use the parameters to update it
+// Update takes an envVar and an id and attempts to use the parameters to update it
 // in the API. Returns a new EnvVar object, or returns an error if one occurs
 func (svc *V1Service) Update(envVar *EnvVar) (*EnvVar, error) {
 	out := EnvVar{}
@@ -128,7 +128,7 @@ func (svc *V1Service) Update(envVar *EnvVar) (*EnvVar, error) {
 	return &out, nil
 }
 
-// UpdateRaw takes a envVar and an id and attempts to use the parameters to update it
+// UpdateRaw takes an envVar and an id and attempts to use the parameters to update it
 // in the API. Modifies the envVar in place, or returns an error if one occurs
 func (svc *V1Service) UpdateRaw(id string, envVar interface{}) ([]byte, error) {
 	return svc.Repository.Update(olhttp.OLHTTPRequest{

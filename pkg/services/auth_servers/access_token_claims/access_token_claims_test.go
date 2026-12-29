@@ -16,7 +16,7 @@ func TestQuery(t *testing.T) {
 		expectedError    error
 		repository       *test.MockRepository
 	}{
-		"It queries all claims assigend to an auth server": {
+		"It queries all claims assigned to an auth server": {
 			queryPayload: &AccessTokenClaimsQuery{AuthServerID: "1"},
 			expectedResponse: []AccessTokenClaim{
 				AccessTokenClaim{

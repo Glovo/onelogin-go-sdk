@@ -2,7 +2,7 @@ package services
 
 import "net/http"
 
-// Repository is a thing that stores and retireves data using these methods. This
+// Repository is a thing that stores and retrieves data using these methods. This
 // could represent a HTTP backend service or a local database or file where business
 // entities live such as apps or users
 type Repository interface {

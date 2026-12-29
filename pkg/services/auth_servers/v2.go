@@ -68,7 +68,7 @@ func (svc *V2Service) GetOne(id int32) (*AuthServer, error) {
 	return &authServer, nil
 }
 
-// Create takes a authServer without an id and attempts to use the parameters to create it
+// Create takes an authServer without an id and attempts to use the parameters to create it
 // in the API. Modifies the authServer in place, or returns an error if one occurs
 func (svc *V2Service) Create(authServer *AuthServer) error {
 	resp, err := svc.Repository.Create(olhttp.OLHTTPRequest{
@@ -86,7 +86,7 @@ func (svc *V2Service) Create(authServer *AuthServer) error {
 	return nil
 }
 
-// Update takes a authServer and an id and attempts to use the parameters to update it
+// Update takes an authServer and an id and attempts to use the parameters to update it
 // in the API. Modifies the authServer in place, or returns an error if one occurs
 func (svc *V2Service) Update(authServer *AuthServer) error {
 	if authServer.ID == nil {
@@ -99,7 +99,7 @@ func (svc *V2Service) Update(authServer *AuthServer) error {
 	return nil
 }
 
-// UpdateRaw takes a authServer and an id and attempts to use the parameters to update it
+// UpdateRaw takes an authServer and an id and attempts to use the parameters to update it
 // in the API. Returns the raw response, or an error if one occurs
 func (svc *V2Service) UpdateRaw(id int32, authServer interface{}) ([]byte, error) {
 	return svc.Repository.Update(olhttp.OLHTTPRequest{
