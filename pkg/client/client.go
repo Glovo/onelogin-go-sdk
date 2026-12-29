@@ -1,4 +1,4 @@
-// Package client provides intergation with api calls.
+// Package client provides integration with api calls.
 package client
 
 import (

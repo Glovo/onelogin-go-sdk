@@ -36,7 +36,7 @@ func New(cfg services.HTTPServiceConfig) *OLHTTPService {
 	}
 }
 
-// Read exectues the HTTP GET method with the given url and query parameters passed in the payload.
+// Read executes the HTTP GET method with the given url and query parameters passed in the payload.
 // It will retrieve all available resources from the remote, up to the specified "limit" if given, that meet the query criteria.
 // This also implies that if a url is for one resource i.e. /resources/:id then only that resource will be returned
 

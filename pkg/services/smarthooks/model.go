@@ -70,7 +70,7 @@ type Condition struct {
 	Value    *string `json:"value,omitempty"`
 }
 
-// EncodeFunction mutates the reciever to base64 encode whatever value is on the Function field
+// EncodeFunction mutates the receiver to base64 encode whatever value is on the Function field
 func (hook *SmartHook) EncodeFunction() error {
 	if hook.Function == nil {
 		return errors.New("No Function Definition Given")
@@ -81,7 +81,7 @@ func (hook *SmartHook) EncodeFunction() error {
 	return nil
 }
 
-// DecodeFunction mutates the reciever to base64 decode whatever value is on the Function field
+// DecodeFunction mutates the receiver to base64 decode whatever value is on the Function field
 func (hook *SmartHook) DecodeFunction() error {
 	if hook.Function == nil {
 		return errors.New("No Function Definition Given")

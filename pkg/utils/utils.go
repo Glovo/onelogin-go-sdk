@@ -69,7 +69,7 @@ func EncodeString(s string) string {
 	return encoded
 }
 
-// DecodeString takes a base64 encoded string and returns the decoeded result.
+// DecodeString takes a base64 encoded string and returns the decoded result.
 // returns the original string if it is not base64 encoded
 func DecodeString(s string) string {
 	if !IsEncoded(s) {

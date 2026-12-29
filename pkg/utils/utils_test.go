@@ -125,7 +125,7 @@ func TestIsEncodedString(t *testing.T) {
 		InputStr       string
 		ExpectedOutput bool
 	}{
-		"It returns true for base64 encoed strings": {
+		"It returns true for base64 encoded strings": {
 			InputStr:       "ZnVuY3Rpb24gbXlGdW5jKCkgey4uLn0=",
 			ExpectedOutput: true,
 		},

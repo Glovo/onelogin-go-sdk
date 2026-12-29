@@ -20,7 +20,7 @@ func TestQuery(t *testing.T) {
 		expectedError    error
 		repository       *test.MockRepository
 	}{
-		"It queries all clients assigend to an auth server": {
+		"It queries all clients assigned to an auth server": {
 			queryPayload: &ClientAppsQuery{AuthServerID: "1"},
 			expectedResponse: []ClientApp{
 				ClientApp{

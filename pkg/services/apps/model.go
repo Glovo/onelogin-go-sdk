@@ -8,7 +8,7 @@ const (
 	AuthMethodSAML
 	AuthMethodAPI
 	AuthMethodGoogle
-	authMethodUnused5 // There is not auth method with the number 5
+	authMethodUnused5 // There is no auth method with the number 5
 	AuthMethodForemsBasedApp
 	AuthMethodWSFED
 	AuthMethodOpenIDConnect
